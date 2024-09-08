@@ -1,5 +1,5 @@
 # Creating a Seed Plugin
-There is a seed plugin in the release.
+There is a seed plugin in the release and also the content folder.
 
 Startiller works by laying out packins based on proc gen.
 Before building Startiller scans the selected plugins for packins that match have a editorid that contains one of the types defined in the generator.
