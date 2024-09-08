@@ -18,7 +18,16 @@ We also inc# lude a worldspace that is cloned as a base to work on. We also grab
 Startiller currently has an issue where it doesnt like gaps in the formid distrubion. To fix that load the seed ESM in xEdit and rightclick on the esm and hit Renum er formids. This will squish the IDs into proper shape.
 
 # Backup -> Test -> prefab cycle
+The way Ive worked so far is:
 
+1. Build a new packin type
+2. Squish ids
+3. Backup esm
+4. Add code to add new type to gen
+5. test
+6. revert to backup esm, make more changes.
+
+I use the Plugin bridge to go from ESM -> ESP : https://www.nexusmods.com/starfield/mods/10189
 
 # Making a POI Playable
 
