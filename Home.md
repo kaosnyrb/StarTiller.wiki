@@ -6,7 +6,7 @@ Before building Startiller scans the selected plugins for packins that match hav
 
 As seen here: https://github.com/kaosnyrb/StarTiller/blob/9eb9660a521c907076c847b191e63292054eb32a/ssf.models/POI/Cellgen/FortCellGen.cs#L42
 
-For example the Fort generator looks for to_pck_wall_ which then finds all the packins that match that editor id.
+For example the Fort generator looks for to_pkn_wall_ which then finds all the packins that match that editor id.
 
 When we are placing packins on the map we select one at random and remove it from the pool. This allows for a limitless amount of wall packins to be made which will be used in generations.
 
