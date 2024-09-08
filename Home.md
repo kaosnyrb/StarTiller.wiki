@@ -2,7 +2,7 @@
 There is a seed plugin in the release and also the content folder.
 
 Startiller works by laying out packins based on proc gen.
-Before building Startiller scans the selected plugins for packins that match have a editorid that contains one of the types defined in the generator.
+Before building Startiller scans the selected plugin for packins that match have a editorid that contains one of the types defined in the generator.
 
 As seen here: https://github.com/kaosnyrb/StarTiller/blob/9eb9660a521c907076c847b191e63292054eb32a/ssf.models/POI/Cellgen/FortCellGen.cs#L42
 
