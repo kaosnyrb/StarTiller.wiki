@@ -41,3 +41,10 @@ Lvl_human_boss (for bounties)
 Alert box (for ai)
 
 # Creating a new generator
+Ive tried to split the generation into a seperate interface:
+
+https://github.com/kaosnyrb/StarTiller/blob/main/ssf.models/POI/Cellgen/StartillerGeneratorInstance.cs
+
+which is passed into the POIbuilder
+
+To make a new one create an implementation of this interface and add it to the form constructor and dowork function:  https://github.com/kaosnyrb/StarTiller/blob/9eb9660a521c907076c847b191e63292054eb32a/Seedstarfield/Form1.cs#L23
